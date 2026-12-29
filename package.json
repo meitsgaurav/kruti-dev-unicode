@@ -1,0 +1,11 @@
+{
+  "name": "kruti-dev-unicode",
+  "version": "1.0.0",
+  "description": "Convert Kruti Dev 010 Hindi text to Unicode and back",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": { "test": "node --test" },
+  "homepage": "https://toolbench.in/tools/typing-test/kruti-dev",
+  "license": "MIT"
+}
